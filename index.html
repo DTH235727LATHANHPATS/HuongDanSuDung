@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hướng dẫn sử dụng hệ thống quản lý</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f5f6fa; }
+        header { background: #2f3640; color: white; padding: 20px; text-align: center; }
+        nav { background: #40739e; padding: 10px; display: flex; gap: 10px; justify-content: center; }
+        nav a { color: white; text-decoration: none; padding: 8px 12px; border-radius: 5px; }
+        nav a:hover { background: #273c75; }
+        .container { padding: 20px; }
+        .card { background: white; padding: 20px; margin-bottom: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        h2 { color: #2f3640; }
+        ul { line-height: 1.8; }
+        footer { text-align: center; padding: 15px; background: #2f3640; color: white; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Hướng dẫn sử dụng hệ thống quản lý</h1>
+    <p>Dành cho phần mềm quản lý của bạn</p>
+</header>
+
+<nav>
+    <a href="#nhanvien">Nhân viên</a>
+    <a href="#sanpham">Sản phẩm</a>
+    <a href="#donhang">Đơn hàng</a>
+    <a href="#baocao">Báo cáo</a>
+</nav>
+
+<div class="container">
+
+    <div class="card" id="nhanvien">
+        <h2>👨‍💼 Quản lý nhân viên</h2>
+        <ul>
+            <li>Thêm nhân viên mới bằng nút <b>Thêm</b></li>
+            <li>Sửa thông tin bằng nút <b>Sửa</b></li>
+            <li>Xóa nhân viên bằng nút <b>Xóa</b></li>
+            <li>Tìm kiếm theo tên hoặc mã</li>
+        </ul>
+    </div>
+
+    <div class="card" id="sanpham">
+        <h2>📦 Quản lý sản phẩm</h2>
+        <ul>
+            <li>Thêm sản phẩm mới</li>
+            <li>Cập nhật giá và số lượng</li>
+            <li>Xóa sản phẩm không còn kinh doanh</li>
+        </ul>
+    </div>
+
+    <div class="card" id="donhang">
+        <h2>🧾 Quản lý đơn hàng</h2>
+        <ul>
+            <li>Tạo đơn hàng mới</li>
+            <li>Chọn sản phẩm và số lượng</li>
+            <li>Tự động tính tổng tiền</li>
+        </ul>
+    </div>
+
+    <div class="card" id="baocao">
+        <h2>📊 Báo cáo & thống kê</h2>
+        <ul>
+            <li>Xem doanh thu theo ngày/tháng</li>
+            <li>Xuất báo cáo ra Excel</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 - Hệ thống quản lý</p>
+</footer>
+
+</body>
+</html>
